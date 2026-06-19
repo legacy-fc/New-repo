@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Business Data Hero Section</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    background:#06152d;
+}
+
+.hero{
+    min-height:100vh;
+    padding:60px 8%;
+    display:flex;
+    align-items:center;
+
+    background-image:
+    linear-gradient(rgba(4,20,45,0.75),
+    rgba(4,20,45,0.75)),
+    url("image/hero-image.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.hero-text{
+    width:40%;
+    color:white;
+}
+
+.hero-text h1{
+    font-size:30px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    color:#9aa7c2;
+    margin-bottom:25px;
+}
+
+.features{
+    list-style:none;
+    margin-bottom:35px;
+}
+
+.features li{
+    font-size:18px;
+    margin-bottom:15px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.check{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:24px;
+    height:24px;
+    background:#32f28f;
+    color:#052033;
+    border-radius:50%;
+    font-size:14px;
+    font-weight:bold;
+}
+
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#32f28f;
+    color:#052033;
+    padding:18px 40px;
+    border-radius:12px;
+    font-size:24px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(50,242,143,0.4);
+}
+
+.hero-image{
+    width:45%;
+}
+
+.hero-image  img{
+    width:100%;
+    display:block;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text,
+.hero-image{
+    width:100%;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.hero-text p,
+.features li{
+    font-size:18px;
+}
+
+.hero-image{
+    margin-top:40px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Optimize Your<br>Business Data</h1>
+
+<p>Optimize your workflow business data.</p>
+
+<ul class="features">
+<li><span class="check">✔</span> Feature solutioning</li>
+<li><span class="check">✔</span> Security integration</li>
+<li><span class="check">✔</span> Business automation</li>
+</ul>
+
+<a href="#" class="btn">Get Started Free</a>
+  
+</div>
+
+</section>
+
+</body>
+</html>
